@@ -40,7 +40,7 @@ public class Main {
 
                 case 1:
 
-                    System.out.println("\n--- All Vehicle Details ---");
+                    System.out.println("All Vehicle Details");
                     for (int i = 0; i < count; i++) {
                         vehicles[i].displayDetails();
                     }
@@ -48,7 +48,7 @@ public class Main {
 
                 case 2:
 
-                    System.out.println("\n--- Available Vehicles ---");
+                    System.out.println("Available Vehicles");
                     for (int i = 0; i < count; i++) {
                         if (vehicles[i].getIsAvailable()) {
                             vehicles[i].displayDetails();
