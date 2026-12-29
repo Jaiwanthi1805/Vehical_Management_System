@@ -16,11 +16,11 @@ class Vehicle {
     }
 
     public Vehicle(int vehicleId, String brand, String model,String vehicleType, double rentalPrice, boolean isAvailable) {
-        setVehicleId(vehicleId);
-        setBrand(brand);
-        setModel(model);
-        setVehicleType(vehicleType);
-        setRentalPrice(rentalPrice);
+        this.vehicleId = vehicleId;
+        this.brand = brand;
+        this.model = model;
+        this.vehicleType = vehicleType;
+        this.rentalPrice = rentalPrice;
         this.isAvailable = isAvailable;
     }
 
