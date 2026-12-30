@@ -99,7 +99,7 @@ class Vehicle {
         System.out.println("Vehicle Type    : " + vehicleType);
         System.out.println("Rental Price    : Rs." + rentalPrice);
         System.out.println("Availability    : " + (isAvailable ? "Available" : "Not Available"));
-        System.out.println("--------------------------------");
+        
     }
 
     public void checkAvailability() {
